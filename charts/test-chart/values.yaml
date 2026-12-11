@@ -9,6 +9,7 @@ replicaCount: 1
 # nginx-unprivileged (rather than stock nginx) is used because it can
 # actually run under the hardened securityContext below (non-root, all
 # capabilities dropped) -- it listens on 8080 instead of 80.
+# @ignored
 image:
   repository: nginxinc/nginx-unprivileged
   # This sets the pull policy for images.
